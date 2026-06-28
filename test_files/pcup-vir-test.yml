@@ -1,0 +1,2800 @@
+---
+WeekendInfo:
+ Encoding: ISO_8859_1
+ TrackName: virginia 2022 full
+ TrackID: 465
+ TrackLength: 5.2169 km
+ TrackLengthOfficial: 5.26 km
+ TrackDisplayName: Virginia International Raceway
+ TrackDisplayShortName: VIR
+ TrackConfigName: Full Course
+ TrackCity: Alton
+ TrackState: VA
+ TrackCountry: USA
+ TrackAltitude: 166.18 m
+ TrackLatitude: 36.568814 m
+ TrackLongitude: -79.206660 m
+ TrackNorthOffset: 4.2700 rad
+ TrackNumTurns: 18
+ TrackPitSpeedLimit: 60.00 kph
+ TrackPaceSpeed: 23.61 kph
+ TrackNumPitStalls: 27
+ TrackType: road course
+ TrackDirection: neutral
+ TrackWeatherType: Realistic
+ TrackSkies: Dynamic
+ TrackSurfaceTemp: 31.53 C
+ TrackSurfaceTempCrew: 45.00 C
+ TrackAirTemp: 28.53 C
+ TrackAirPressure: 29.48 Hg
+ TrackAirDensity: 1.14 kg/m^3
+ TrackWindVel: 3.56 m/s
+ TrackWindDir: 1.13 rad
+ TrackRelativeHumidity: 48 %
+ TrackFogLevel: 0 %
+ TrackPrecipitation: 0 %
+ TrackCleanup: 0
+ TrackDynamicTrack: 1
+ TrackVersion: 2026.06.05.03
+ SeriesID: 299
+ SeasonID: 6297
+ SessionID: 313032487
+ SubSessionID: 86619263
+ LeagueID: 0
+ Official: 1
+ RaceWeek: 0
+ EventType: Race
+ Category: SportsCar
+ SimMode: full
+ TeamRacing: 0
+ MinDrivers: 0
+ MaxDrivers: 1
+ DCRuleSet: None
+ QualifierMustStartRace: 0
+ NumCarClasses: 1
+ NumCarTypes: 2
+ HeatRacing: 0
+ BuildType: Release
+ BuildTarget: Members
+ BuildVersion: 2026.06.12.02
+ RaceFarm: DE-Fra
+ WeekendOptions:
+  NumStarters: 25
+  StartingGrid: 2x2 inline pole on left
+  QualifyScoring: best lap
+  CourseCautions: local
+  StandingStart: 1
+  ShortParadeLap: 0
+  Restarts: double file lapped cars behind
+  WeatherType: Realistic
+  Skies: Dynamic
+  WindDirection: N
+  WindSpeed: 3.22 km/h
+  WeatherTemp: 25.56 C
+  RelativeHumidity: 45 %
+  FogLevel: 0 %
+  TimeOfDay: 3:35 pm
+  Date: 2026-06-20
+  EarthRotationSpeedupFactor: 1
+  Unofficial: 0
+  CommercialMode: consumer
+  NightMode: variable
+  IsFixedSetup: 0
+  StrictLapsChecking: default
+  HasOpenRegistration: 0
+  HardcoreLevel: 1
+  NumJokerLaps: 0
+  IncidentLimit: 25
+  IncidentWarningInitialLimit: 17
+  IncidentWarningSubsequentLimit: 17
+  FastRepairsLimit: 0
+  GreenWhiteCheckeredLimit: 0
+ TelemetryOptions:
+  TelemetryDiskFile: ""
+
+SessionInfo:
+ CurrentSessionNum: 2
+ Sessions:
+ - SessionNum: 0
+   SessionLaps: unlimited
+   SessionTime: 180.0000 sec
+   SessionNumLapsToAvg: 0
+   SessionType: Practice
+   SessionTrackRubberState: moderately high usage
+   SessionName: PRACTICE
+   SessionSubType: 
+   SessionSkipped: 0
+   SessionRunGroupsUsed: 0
+   SessionEnforceTireCompoundChange: 0
+   ResultsPositions:
+   - Position: 1
+     ClassPosition: 0
+     CarIdx: 7
+     Lap: 1
+     Time: 111.3284
+     FastestLap: 1
+     FastestTime: 111.3284
+     LastTime: 111.3284
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 1.103
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 2
+     ClassPosition: 1
+     CarIdx: 15
+     Lap: 1
+     Time: 111.7448
+     FastestLap: 1
+     FastestTime: 111.7448
+     LastTime: 111.7448
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 1.099
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 3
+     ClassPosition: 2
+     CarIdx: 3
+     Lap: 1
+     Time: 113.4957
+     FastestLap: 1
+     FastestTime: 113.4957
+     LastTime: 113.4957
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 1.102
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 4
+     ClassPosition: 3
+     CarIdx: 0
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 5
+     ClassPosition: 4
+     CarIdx: 1
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.994
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 6
+     ClassPosition: 5
+     CarIdx: 2
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 7
+     ClassPosition: 6
+     CarIdx: 4
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 8
+     ClassPosition: 7
+     CarIdx: 5
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.575
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 9
+     ClassPosition: 8
+     CarIdx: 6
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 10
+     ClassPosition: 9
+     CarIdx: 8
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.666
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 11
+     ClassPosition: 10
+     CarIdx: 9
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 1.058
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 12
+     ClassPosition: 11
+     CarIdx: 10
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 13
+     ClassPosition: 12
+     CarIdx: 11
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.863
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 14
+     ClassPosition: 13
+     CarIdx: 12
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.357
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 15
+     ClassPosition: 14
+     CarIdx: 13
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 16
+     ClassPosition: 15
+     CarIdx: 14
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.866
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 17
+     ClassPosition: 16
+     CarIdx: 16
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 18
+     ClassPosition: 17
+     CarIdx: 17
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 19
+     ClassPosition: 18
+     CarIdx: 18
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.583
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 20
+     ClassPosition: 19
+     CarIdx: 19
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 21
+     ClassPosition: 20
+     CarIdx: 20
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 22
+     ClassPosition: 21
+     CarIdx: 21
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.656
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 23
+     ClassPosition: 22
+     CarIdx: 22
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 24
+     ClassPosition: 23
+     CarIdx: 23
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.588
+     Incidents: 2
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   ResultsFastestLap:
+   - CarIdx: 7
+     FastestLap: 1
+     FastestTime: 111.3284
+   ResultsAverageLapTime: -1.0000
+   ResultsNumCautionFlags: 0
+   ResultsNumCautionLaps: 0
+   ResultsNumLeadChanges: 0
+   ResultsLapsComplete: -1
+   ResultsOfficial: 1
+ - SessionNum: 1
+   SessionLaps: 2
+   SessionTime: 480.0000 sec
+   SessionNumLapsToAvg: 0
+   SessionType: Lone Qualify
+   SessionTrackRubberState: carry over
+   SessionName: QUALIFY
+   SessionSubType: 
+   SessionSkipped: 0
+   SessionRunGroupsUsed: 0
+   SessionEnforceTireCompoundChange: 0
+   ResultsPositions:
+   - Position: 1
+     ClassPosition: 0
+     CarIdx: 0
+     Lap: 2
+     Time: 105.2797
+     FastestLap: 2
+     FastestTime: 105.2797
+     LastTime: 105.2797
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.049
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 2
+     ClassPosition: 1
+     CarIdx: 5
+     Lap: 2
+     Time: 105.3409
+     FastestLap: 2
+     FastestTime: 105.3409
+     LastTime: 105.3409
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.037
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 3
+     ClassPosition: 2
+     CarIdx: 1
+     Lap: 2
+     Time: 105.3886
+     FastestLap: 2
+     FastestTime: 105.3886
+     LastTime: 105.3886
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.095
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 4
+     ClassPosition: 3
+     CarIdx: 2
+     Lap: 1
+     Time: 105.4818
+     FastestLap: 1
+     FastestTime: 105.4818
+     LastTime: 105.4818
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 2.522
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 5
+     ClassPosition: 4
+     CarIdx: 4
+     Lap: 2
+     Time: 105.6258
+     FastestLap: 2
+     FastestTime: 105.6258
+     LastTime: 105.6258
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.077
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 6
+     ClassPosition: 5
+     CarIdx: 3
+     Lap: 2
+     Time: 105.6548
+     FastestLap: 2
+     FastestTime: 105.6548
+     LastTime: 105.6548
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.141
+     Incidents: 2
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 7
+     ClassPosition: 6
+     CarIdx: 10
+     Lap: 2
+     Time: 105.8026
+     FastestLap: 2
+     FastestTime: 105.8026
+     LastTime: 105.8026
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.110
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 8
+     ClassPosition: 7
+     CarIdx: 11
+     Lap: 1
+     Time: 105.9444
+     FastestLap: 1
+     FastestTime: 105.9444
+     LastTime: 105.9444
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 2.477
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 9
+     ClassPosition: 8
+     CarIdx: 9
+     Lap: 2
+     Time: 106.0173
+     FastestLap: 2
+     FastestTime: 106.0173
+     LastTime: 106.0173
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.060
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 10
+     ClassPosition: 9
+     CarIdx: 16
+     Lap: 2
+     Time: 106.0664
+     FastestLap: 2
+     FastestTime: 106.0664
+     LastTime: 106.0664
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.974
+     Incidents: 3
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 11
+     ClassPosition: 10
+     CarIdx: 14
+     Lap: 1
+     Time: 106.1059
+     FastestLap: 1
+     FastestTime: 106.1059
+     LastTime: 106.1059
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 2.523
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 12
+     ClassPosition: 11
+     CarIdx: 15
+     Lap: 2
+     Time: 106.1776
+     FastestLap: 2
+     FastestTime: 106.1776
+     LastTime: 106.1776
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.049
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 13
+     ClassPosition: 12
+     CarIdx: 7
+     Lap: 1
+     Time: 106.1908
+     FastestLap: 1
+     FastestTime: 106.1908
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.065
+     Incidents: 2
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 14
+     ClassPosition: 13
+     CarIdx: 6
+     Lap: 2
+     Time: 106.2481
+     FastestLap: 2
+     FastestTime: 106.2481
+     LastTime: 106.2481
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.712
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 15
+     ClassPosition: 14
+     CarIdx: 8
+     Lap: 2
+     Time: 106.3295
+     FastestLap: 2
+     FastestTime: 106.3295
+     LastTime: 106.3295
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.079
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 16
+     ClassPosition: 15
+     CarIdx: 12
+     Lap: 1
+     Time: 106.3548
+     FastestLap: 1
+     FastestTime: 106.3548
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.102
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 17
+     ClassPosition: 16
+     CarIdx: 21
+     Lap: 2
+     Time: 106.4161
+     FastestLap: 2
+     FastestTime: 106.4161
+     LastTime: 106.4161
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.921
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 18
+     ClassPosition: 17
+     CarIdx: 19
+     Lap: 2
+     Time: 106.4336
+     FastestLap: 2
+     FastestTime: 106.4336
+     LastTime: 106.4336
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.054
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 19
+     ClassPosition: 18
+     CarIdx: 18
+     Lap: 2
+     Time: 106.5576
+     FastestLap: 2
+     FastestTime: 106.5576
+     LastTime: 106.5576
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.072
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 20
+     ClassPosition: 19
+     CarIdx: 13
+     Lap: 2
+     Time: 106.6894
+     FastestLap: 2
+     FastestTime: 106.6894
+     LastTime: 106.6894
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 3.052
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 21
+     ClassPosition: 20
+     CarIdx: 22
+     Lap: 1
+     Time: 106.7820
+     FastestLap: 1
+     FastestTime: 106.7820
+     LastTime: 106.7820
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 2.547
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 22
+     ClassPosition: 21
+     CarIdx: 23
+     Lap: 2
+     Time: 108.2398
+     FastestLap: 2
+     FastestTime: 108.2398
+     LastTime: 108.2398
+     LapsLed: 0
+     LapsComplete: 2
+     JokerLapsComplete: 0
+     LapsDriven: 4.049
+     Incidents: 1
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 23
+     ClassPosition: 22
+     CarIdx: 17
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 0
+     JokerLapsComplete: 0
+     LapsDriven: 0.000
+     Incidents: 0
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   - Position: 24
+     ClassPosition: 23
+     CarIdx: 20
+     Lap: 0
+     Time: -1.0000
+     FastestLap: -1
+     FastestTime: -1.0000
+     LastTime: -1.0000
+     LapsLed: 0
+     LapsComplete: 1
+     JokerLapsComplete: 0
+     LapsDriven: 2.544
+     Incidents: 4
+     ReasonOutId: 0
+     ReasonOutStr: Running
+   ResultsFastestLap:
+   - CarIdx: 0
+     FastestLap: 2
+     FastestTime: 105.2797
+   ResultsAverageLapTime: -1.0000
+   ResultsNumCautionFlags: 0
+   ResultsNumCautionLaps: 0
+   ResultsNumLeadChanges: 0
+   ResultsLapsComplete: -1
+   ResultsOfficial: 1
+ - SessionNum: 2
+   SessionLaps: 15
+   SessionTime: unlimited
+   SessionNumLapsToAvg: 0
+   SessionType: Race
+   SessionTrackRubberState: carry over
+   SessionName: RACE
+   SessionSubType: 
+   SessionSkipped: 0
+   SessionRunGroupsUsed: 0
+   SessionEnforceTireCompoundChange: 0
+   ResultsPositions:
+   ResultsFastestLap:
+   - CarIdx: 255
+     FastestLap: 0
+     FastestTime: -1.0000
+   ResultsAverageLapTime: -1.0000
+   ResultsNumCautionFlags: 0
+   ResultsNumCautionLaps: 0
+   ResultsNumLeadChanges: 0
+   ResultsLapsComplete: -1
+   ResultsOfficial: 0
+
+QualifyResultsInfo:
+ Results:
+ - Position: 0
+   ClassPosition: 0
+   CarIdx: 0
+   FastestLap: 2
+   FastestTime: 105.2797
+ - Position: 1
+   ClassPosition: 1
+   CarIdx: 5
+   FastestLap: 2
+   FastestTime: 105.3409
+ - Position: 2
+   ClassPosition: 2
+   CarIdx: 1
+   FastestLap: 2
+   FastestTime: 105.3886
+ - Position: 3
+   ClassPosition: 3
+   CarIdx: 2
+   FastestLap: 1
+   FastestTime: 105.4818
+ - Position: 4
+   ClassPosition: 4
+   CarIdx: 4
+   FastestLap: 2
+   FastestTime: 105.6258
+ - Position: 5
+   ClassPosition: 5
+   CarIdx: 3
+   FastestLap: 2
+   FastestTime: 105.6548
+ - Position: 6
+   ClassPosition: 6
+   CarIdx: 10
+   FastestLap: 2
+   FastestTime: 105.8026
+ - Position: 7
+   ClassPosition: 7
+   CarIdx: 11
+   FastestLap: 1
+   FastestTime: 105.9444
+ - Position: 8
+   ClassPosition: 8
+   CarIdx: 9
+   FastestLap: 2
+   FastestTime: 106.0173
+ - Position: 9
+   ClassPosition: 9
+   CarIdx: 16
+   FastestLap: 2
+   FastestTime: 106.0664
+ - Position: 10
+   ClassPosition: 10
+   CarIdx: 14
+   FastestLap: 1
+   FastestTime: 106.1059
+ - Position: 11
+   ClassPosition: 11
+   CarIdx: 15
+   FastestLap: 2
+   FastestTime: 106.1776
+ - Position: 12
+   ClassPosition: 12
+   CarIdx: 7
+   FastestLap: 1
+   FastestTime: 106.1908
+ - Position: 13
+   ClassPosition: 13
+   CarIdx: 6
+   FastestLap: 2
+   FastestTime: 106.2481
+ - Position: 14
+   ClassPosition: 14
+   CarIdx: 8
+   FastestLap: 2
+   FastestTime: 106.3295
+ - Position: 15
+   ClassPosition: 15
+   CarIdx: 12
+   FastestLap: 1
+   FastestTime: 106.3548
+ - Position: 16
+   ClassPosition: 16
+   CarIdx: 21
+   FastestLap: 2
+   FastestTime: 106.4161
+ - Position: 17
+   ClassPosition: 17
+   CarIdx: 19
+   FastestLap: 2
+   FastestTime: 106.4336
+ - Position: 18
+   ClassPosition: 18
+   CarIdx: 18
+   FastestLap: 2
+   FastestTime: 106.5576
+ - Position: 19
+   ClassPosition: 19
+   CarIdx: 13
+   FastestLap: 2
+   FastestTime: 106.6894
+ - Position: 20
+   ClassPosition: 20
+   CarIdx: 22
+   FastestLap: 1
+   FastestTime: 106.7820
+ - Position: 21
+   ClassPosition: 21
+   CarIdx: 23
+   FastestLap: 2
+   FastestTime: 108.2398
+ - Position: 22
+   ClassPosition: 22
+   CarIdx: 17
+   FastestLap: 0
+   FastestTime: -1.0000
+ - Position: 23
+   ClassPosition: 23
+   CarIdx: 20
+   FastestLap: 0
+   FastestTime: -1.0000
+
+CameraInfo:
+ Groups:
+ - GroupNum: 1
+   GroupName: Nose
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamNose
+ - GroupNum: 2
+   GroupName: Gearbox
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamGearbox
+ - GroupNum: 3
+   GroupName: Roll Bar
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamRoll Bar
+ - GroupNum: 4
+   GroupName: LF Susp
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamLF Susp
+ - GroupNum: 5
+   GroupName: LR Susp
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamLR Susp
+ - GroupNum: 6
+   GroupName: Gyro
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamGyro
+ - GroupNum: 7
+   GroupName: RF Susp
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamRF Susp
+ - GroupNum: 8
+   GroupName: RR Susp
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamRR Susp
+ - GroupNum: 9
+   GroupName: Cockpit
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamCockpit
+ - GroupNum: 10
+   GroupName: Scenic
+   IsScenic: true
+   Cameras:
+   - CameraNum: 1
+     CameraName: Scenic_07
+   - CameraNum: 2
+     CameraName: Scenic_08
+   - CameraNum: 3
+     CameraName: Scenic_09
+   - CameraNum: 4
+     CameraName: Scenic_10
+   - CameraNum: 5
+     CameraName: Scenic_02
+   - CameraNum: 6
+     CameraName: Scenic_03
+   - CameraNum: 7
+     CameraName: Scenic_05
+   - CameraNum: 8
+     CameraName: Scenic_04
+   - CameraNum: 9
+     CameraName: Scenic_06
+   - CameraNum: 10
+     CameraName: Scenic_01
+ - GroupNum: 11
+   GroupName: TV1
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamTV1_00
+   - CameraNum: 2
+     CameraName: CamTV1_01
+   - CameraNum: 3
+     CameraName: CamTV1_02
+   - CameraNum: 4
+     CameraName: CamTV1_03
+   - CameraNum: 5
+     CameraName: CamTV1_05
+   - CameraNum: 6
+     CameraName: CamTV1_04
+   - CameraNum: 7
+     CameraName: CamTV1_06
+   - CameraNum: 8
+     CameraName: CamTV1_07
+   - CameraNum: 9
+     CameraName: CamTV1_08
+   - CameraNum: 10
+     CameraName: CamTV1_09
+ - GroupNum: 12
+   GroupName: TV2
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamTV2_04
+   - CameraNum: 2
+     CameraName: CamTV2_01
+   - CameraNum: 3
+     CameraName: CamTV2_02
+   - CameraNum: 4
+     CameraName: CamTV2_03
+   - CameraNum: 5
+     CameraName: CamTV2_05
+   - CameraNum: 6
+     CameraName: CamTV2_07
+   - CameraNum: 7
+     CameraName: CamTV2_08
+   - CameraNum: 8
+     CameraName: CamTV2_09
+   - CameraNum: 9
+     CameraName: CamTV2_10
+   - CameraNum: 10
+     CameraName: CamTV2_15
+   - CameraNum: 11
+     CameraName: CamTV2_12
+   - CameraNum: 12
+     CameraName: CamTV2_13
+   - CameraNum: 13
+     CameraName: CamTV2_14
+   - CameraNum: 14
+     CameraName: CamTV2_11
+   - CameraNum: 15
+     CameraName: CamTV2_00
+ - GroupNum: 13
+   GroupName: TV3
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamTV3_03
+   - CameraNum: 2
+     CameraName: CamTV3_01
+   - CameraNum: 3
+     CameraName: CamTV3_02
+   - CameraNum: 4
+     CameraName: CamTV3_04
+   - CameraNum: 5
+     CameraName: CamTV3_05
+   - CameraNum: 6
+     CameraName: CamTV3_06
+   - CameraNum: 7
+     CameraName: CamTV3_07
+   - CameraNum: 8
+     CameraName: CamTV3_08
+   - CameraNum: 9
+     CameraName: CamTV3_09
+   - CameraNum: 10
+     CameraName: CamTV3_10
+ - GroupNum: 14
+   GroupName: TV Static
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamTV4_00
+   - CameraNum: 2
+     CameraName: CamTV4_01
+   - CameraNum: 3
+     CameraName: CamTV4_02
+   - CameraNum: 4
+     CameraName: CamTV4_03
+   - CameraNum: 5
+     CameraName: CamTV4_04
+   - CameraNum: 6
+     CameraName: CamTV4_05
+   - CameraNum: 7
+     CameraName: CamTV4_06
+   - CameraNum: 8
+     CameraName: CamTV4_08
+   - CameraNum: 9
+     CameraName: CamTV4_07
+   - CameraNum: 10
+     CameraName: CamTV4_10
+   - CameraNum: 11
+     CameraName: CamTV4_09
+   - CameraNum: 12
+     CameraName: CamTV4_11
+   - CameraNum: 13
+     CameraName: CamTV4_12
+   - CameraNum: 14
+     CameraName: CamTV4_13
+   - CameraNum: 15
+     CameraName: CamTV4_14
+   - CameraNum: 16
+     CameraName: CamTV4_15
+   - CameraNum: 17
+     CameraName: CamTV4_16
+   - CameraNum: 18
+     CameraName: CamTV4_17
+ - GroupNum: 15
+   GroupName: TV Mixed
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamTV3_09b
+   - CameraNum: 2
+     CameraName: CamTV1_00
+   - CameraNum: 3
+     CameraName: CamTV1_01
+   - CameraNum: 4
+     CameraName: CamTV1_02
+   - CameraNum: 5
+     CameraName: CamTV1_04
+   - CameraNum: 6
+     CameraName: CamTV1_05
+   - CameraNum: 7
+     CameraName: CamTV1_06
+   - CameraNum: 8
+     CameraName: CamTV1_07
+   - CameraNum: 9
+     CameraName: CamTV1_09
+   - CameraNum: 10
+     CameraName: CamTV2_00
+   - CameraNum: 11
+     CameraName: CamTV2_01
+   - CameraNum: 12
+     CameraName: CamTV2_02
+   - CameraNum: 13
+     CameraName: CamTV2_03
+   - CameraNum: 14
+     CameraName: CamTV2_04
+   - CameraNum: 15
+     CameraName: CamTV2_05
+   - CameraNum: 16
+     CameraName: CamTV2_06
+   - CameraNum: 17
+     CameraName: CamTV2_07
+   - CameraNum: 18
+     CameraName: CamTV2_08
+   - CameraNum: 19
+     CameraName: CamTV2_09
+   - CameraNum: 20
+     CameraName: CamTV2_10
+   - CameraNum: 21
+     CameraName: CamTV2_11
+   - CameraNum: 22
+     CameraName: CamTV2_12
+   - CameraNum: 23
+     CameraName: CamTV2_14
+   - CameraNum: 24
+     CameraName: CamTV2_15
+   - CameraNum: 25
+     CameraName: CamTV3_01
+   - CameraNum: 26
+     CameraName: CamTV3_02
+   - CameraNum: 27
+     CameraName: CamTV3_03
+   - CameraNum: 28
+     CameraName: CamTV3_04
+   - CameraNum: 29
+     CameraName: CamTV3_05
+   - CameraNum: 30
+     CameraName: CamTV3_05b
+   - CameraNum: 31
+     CameraName: CamTV3_06
+   - CameraNum: 32
+     CameraName: CamTV3_07
+   - CameraNum: 33
+     CameraName: CamTV3_07b
+   - CameraNum: 34
+     CameraName: CamTV3_08
+   - CameraNum: 35
+     CameraName: CamTV3_09
+   - CameraNum: 36
+     CameraName: CamTV3_10
+   - CameraNum: 37
+     CameraName: CamTV4_00
+ - GroupNum: 16
+   GroupName: Pit Lane
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamPit Lane
+ - GroupNum: 17
+   GroupName: Pit Lane 2
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamPit Lane 2
+ - GroupNum: 18
+   GroupName: Blimp
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamBlimp
+ - GroupNum: 19
+   GroupName: Chopper
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamChopper
+ - GroupNum: 20
+   GroupName: Chase
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamChase
+ - GroupNum: 21
+   GroupName: Far Chase
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamFar Chase
+ - GroupNum: 22
+   GroupName: Rear Chase
+   Cameras:
+   - CameraNum: 1
+     CameraName: CamRear Chase
+
+RadioInfo:
+ SelectedRadioNum: 0
+ Radios:
+ - RadioNum: 0
+   HopCount: 2
+   NumFrequencies: 5
+   TunedToFrequencyNum: 0
+   ScanningIsOn: 1
+   Frequencies:
+   - FrequencyNum: 0
+     FrequencyName: "@ALLTEAMS"
+     Priority: 12
+     CarIdx: -1
+     EntryIdx: -1
+     ClubID: 0
+     CanScan: 1
+     CanSquawk: 1
+     Muted: 0
+     IsMutable: 1
+     IsDeletable: 0
+   - FrequencyNum: 1
+     FrequencyName: "@DRIVERS"
+     Priority: 15
+     CarIdx: -1
+     EntryIdx: -1
+     ClubID: 0
+     CanScan: 1
+     CanSquawk: 0
+     Muted: 0
+     IsMutable: 1
+     IsDeletable: 0
+   - FrequencyNum: 2
+     FrequencyName: "@TEAM"
+     Priority: 60
+     CarIdx: 13
+     EntryIdx: -1
+     ClubID: 0
+     CanScan: 1
+     CanSquawk: 1
+     Muted: 0
+     IsMutable: 0
+     IsDeletable: 0
+   - FrequencyNum: 3
+     FrequencyName: "@RACECONTROL"
+     Priority: 80
+     CarIdx: -1
+     EntryIdx: -1
+     ClubID: 0
+     CanScan: 1
+     CanSquawk: 0
+     Muted: 0
+     IsMutable: 0
+     IsDeletable: 0
+   - FrequencyNum: 4
+     FrequencyName: "@PRIVATE"
+     Priority: 70
+     CarIdx: -1
+     EntryIdx: 14
+     ClubID: 0
+     CanScan: 1
+     CanSquawk: 1
+     Muted: 0
+     IsMutable: 0
+     IsDeletable: 0
+
+DriverInfo:
+ DriverCarIdx: 13
+ DriverUserID: 880807
+ PaceCarIdx: 62
+ DriverIsAdmin: 0
+ DriverHeadPosX: -0.258
+ DriverHeadPosY: 0.339
+ DriverHeadPosZ: 0.618
+ DriverCarIsElectric: 0
+ DriverCarIdleRPM: 1600.000
+ DriverCarRedLine: 9150.000
+ DriverCarEngCylinderCount: 6
+ DriverCarFuelKgPerLtr: 0.750
+ DriverCarFuelMaxLtr: 110.000
+ DriverCarMaxFuelPct: 1.000
+ DriverCarGearNumForward: 6
+ DriverCarGearNeutral: 1
+ DriverCarGearReverse: 1
+ DriverGearboxType: Sequential
+ DriverGearboxControlType: Sequential
+ DriverCarShiftAid: Antistall
+ DriverCarSLFirstRPM: 6700.000
+ DriverCarSLShiftRPM: 8500.000
+ DriverCarSLLastRPM: 8275.000
+ DriverCarSLBlinkRPM: 8500.000
+ DriverCarVersion: 2026.06.08.01
+ DriverPitTrkPct: 0.953569
+ DriverCarEstLapTime: 104.5809
+ DriverSetupName: VIR\2026S3W1\HYMO_PCUP_26S3_VIR_ER.sto
+ DriverSetupIsModified: 0
+ DriverSetupLoadTypeName: user
+ DriverSetupPassedTech: 1
+ DriverIncidentCount: 0
+ DriverBrakeCurvingFactor: 0.001
+ DriverTires:
+ - TireIndex: 0
+   TireCompoundType: "Hard"
+ - TireIndex: 1
+   TireCompoundType: "Wet"
+ Drivers:
+ - CarIdx: 0
+   UserName: Gabriel Csík
+   AbbrevName: Csík, G
+   Initials: GC
+   UserID: 1008798
+   TeamID: 0
+   TeamName: Gabriel Csík
+   CarNumber: "1"
+   CarNumberRaw: 1
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 8477
+   LicLevel: 15
+   LicSubLevel: 383
+   LicString: B 3.83
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 0,000000,ed2129,000000
+   HelmetDesignStr: 27,007dff,000000,ff7300
+   SuitDesignStr: 13,000000,ffa100,00baff
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Slovakia
+   FlairID: 191
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 1
+   UserName: Marco González
+   AbbrevName: González, M
+   Initials: MG
+   UserID: 396419
+   TeamID: 0
+   TeamName: Marco González
+   CarNumber: "2"
+   CarNumberRaw: 2
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 7757
+   LicLevel: 15
+   LicSubLevel: 329
+   LicString: B 3.29
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,ffff00,ec1212,ffffff
+   HelmetDesignStr: 9,ffff00,ec1212,ffffff
+   SuitDesignStr: 10,ff560e,e8f22e,ffffff
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Spain
+   FlairID: 198
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 2
+   UserName: Will Foulkes
+   AbbrevName: Foulkes, W
+   Initials: WF
+   UserID: 82032
+   TeamID: 0
+   TeamName: Will Foulkes
+   CarNumber: "3"
+   CarNumberRaw: 3
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 7517
+   LicLevel: 15
+   LicSubLevel: 363
+   LicString: B 3.63
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,000000,feec04,e20100
+   HelmetDesignStr: 58,000000,feec04,e20100
+   SuitDesignStr: 27,fc0706,ffffff,24097e
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: United Kingdom
+   FlairID: 222
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 3
+   UserName: Sait Emir
+   AbbrevName: Emir, S
+   Initials: SE
+   UserID: 1017817
+   TeamID: 0
+   TeamName: Sait Emir
+   CarNumber: "4"
+   CarNumberRaw: 4
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 6954
+   LicLevel: 19
+   LicSubLevel: 320
+   LicString: A 3.20
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 0,03003b,650000,2a2a2a;a67d00
+   HelmetDesignStr: 37,00002d,00002d,5f0000
+   SuitDesignStr: 17,ffffff,003d0c,0a005c
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: TÃ¼rkiye
+   FlairID: 215
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 4
+   UserName: Samuel Suopanki
+   AbbrevName: Suopanki, S
+   Initials: SS
+   UserID: 1214810
+   TeamID: 0
+   TeamName: Samuel Suopanki
+   CarNumber: "5"
+   CarNumberRaw: 5
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 6662
+   LicLevel: 19
+   LicSubLevel: 368
+   LicString: A 3.68
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 5,000000,ffffff,ffffff
+   HelmetDesignStr: 57,ffffff,ffffff,ffffff
+   SuitDesignStr: 4,ffffff,ffffff,ffffff
+   BodyType: 1
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Finland
+   FlairID: 70
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 5
+   UserName: Ellis Bell
+   AbbrevName: Bell, E
+   Initials: EB
+   UserID: 1248614
+   TeamID: 0
+   TeamName: Ellis Bell
+   CarNumber: "6"
+   CarNumberRaw: 6
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 6439
+   LicLevel: 18
+   LicSubLevel: 268
+   LicString: A 2.68
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,b4862d,ffffff,0185ff
+   HelmetDesignStr: 9,b4862d,ffffff,0185ff
+   SuitDesignStr: 1,ffbc0e,ffffff,044a84
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Scotland
+   FlairID: 237
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 6
+   UserName: Scott Brazier
+   AbbrevName: Brazier, S
+   Initials: SB
+   UserID: 152944
+   TeamID: 0
+   TeamName: Scott Brazier
+   CarNumber: "7"
+   CarNumberRaw: 7
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 5814
+   LicLevel: 14
+   LicSubLevel: 258
+   LicString: B 2.58
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,000000,051fd6,d10a11;f141db
+   HelmetDesignStr: 62,000000,051fd6,d10a11
+   SuitDesignStr: 17,000000,2a3795,ea0b0b
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Scotland
+   FlairID: 237
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 7
+   UserName: Drilon Osmani
+   AbbrevName: Osmani, D
+   Initials: DO
+   UserID: 1181907
+   TeamID: 0
+   TeamName: Drilon Osmani
+   CarNumber: "8"
+   CarNumberRaw: 8
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 5284
+   LicLevel: 19
+   LicSubLevel: 369
+   LicString: A 3.69
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 1,ff0000,00ff00,0000ff,000000
+   HelmetDesignStr: 35,ffffff,ff2001,0a0a0a
+   SuitDesignStr: 1,ffffff,ff2001,0a0a0a
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Albania
+   FlairID: 5
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 8
+   UserName: Alex Lhuillier
+   AbbrevName: Lhuillier, A
+   Initials: AL
+   UserID: 638250
+   TeamID: 0
+   TeamName: Alex Lhuillier
+   CarNumber: "9"
+   CarNumberRaw: 9
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 5208
+   LicLevel: 20
+   LicSubLevel: 499
+   LicString: A 4.99
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,ffffff,111111,fc0706
+   HelmetDesignStr: 18,ffffff,111111,fc0706
+   SuitDesignStr: 20,ffffff,111111,fc0706
+   BodyType: 0
+   FaceType: 4
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: France
+   FlairID: 71
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 9
+   UserName: Marcin Gadzinski
+   AbbrevName: Gadzinski, M
+   Initials: MG
+   UserID: 186604
+   TeamID: 0
+   TeamName: Marcin Gadzinski
+   CarNumber: "10"
+   CarNumberRaw: 10
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 4905
+   LicLevel: 15
+   LicSubLevel: 377
+   LicString: B 3.77
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,1004f6,e4f109,da0b1c
+   HelmetDesignStr: 11,1004f6,e4f109,da0b1c
+   SuitDesignStr: 2,06ef08,e60a1c,1b2dc5
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Poland
+   FlairID: 167
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 10
+   UserName: Maxwell Hoovler
+   AbbrevName: Hoovler, M
+   Initials: MH
+   UserID: 967037
+   TeamID: 0
+   TeamName: Maxwell Hoovler
+   CarNumber: "11"
+   CarNumberRaw: 11
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 4560
+   LicLevel: 19
+   LicSubLevel: 360
+   LicString: A 3.60
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,000000,17eaff,727272;8fff00
+   HelmetDesignStr: 61,000000,17eaff,727272
+   SuitDesignStr: 19,000000,17eaff,949494
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: United States
+   FlairID: 223
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 11
+   UserName: Urho Kutila
+   AbbrevName: Kutila, U
+   Initials: UK
+   UserID: 1094359
+   TeamID: 0
+   TeamName: Urho Kutila
+   CarNumber: "12"
+   CarNumberRaw: 12
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 4402
+   LicLevel: 15
+   LicSubLevel: 395
+   LicString: B 3.95
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 7,ffffff,ffffff,000000;000000
+   HelmetDesignStr: 9,00ff29,ffffff,000000
+   SuitDesignStr: 32,ffffff,00ff0a,ffffff
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 2
+   CarSponsor_2: 7
+   ClubName: None
+   ClubID: 0
+   FlairName: Finland
+   FlairID: 70
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 12
+   UserName: Leo Prim
+   AbbrevName: Prim, L
+   Initials: LP
+   UserID: 668875
+   TeamID: 0
+   TeamName: Leo Prim
+   CarNumber: "13"
+   CarNumberRaw: 13
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 4299
+   LicLevel: 14
+   LicSubLevel: 285
+   LicString: B 2.85
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,000000,111111,fc0505,000000
+   HelmetDesignStr: 3,000000,111111,fc0505
+   SuitDesignStr: 2,000000,111111,fc0505
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Sweden
+   FlairID: 203
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 13
+   UserName: Pawel Achtelik
+   AbbrevName: Achtelik, P
+   Initials: PA
+   UserID: 880807
+   TeamID: 0
+   TeamName: Pawel Achtelik
+   CarNumber: "14"
+   CarNumberRaw: 14
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3656
+   LicLevel: 18
+   LicSubLevel: 282
+   LicString: A 2.82
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 1,ff0000,00ff00,0000ff
+   HelmetDesignStr: 59,000000,3f0084,ffffff
+   SuitDesignStr: 21,000000,520090,d8d8d8
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Poland
+   FlairID: 167
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: 0
+   TeamIncidentCount: 0
+ - CarIdx: 14
+   UserName: Leeroy Malmross
+   AbbrevName: Malmross, L
+   Initials: LM
+   UserID: 1069718
+   TeamID: 0
+   TeamName: Leeroy Malmross
+   CarNumber: "15"
+   CarNumberRaw: 15
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3575
+   LicLevel: 11
+   LicSubLevel: 360
+   LicString: C 3.60
+   LicColor: 0xfeec04
+   IsSpectator: 0
+   CarDesignStr: 14,00e902,027800,ffffff
+   HelmetDesignStr: 31,f200ff,f200ff,eb00ff
+   SuitDesignStr: 1,000000,000000,010101
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Denmark
+   FlairID: 56
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 15
+   UserName: Jarkko Haavikko
+   AbbrevName: Haavikko, J
+   Initials: JH
+   UserID: 624869
+   TeamID: 0
+   TeamName: Jarkko Haavikko
+   CarNumber: "16"
+   CarNumberRaw: 16
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3378
+   LicLevel: 19
+   LicSubLevel: 366
+   LicString: A 3.66
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 8,ffe887,f9d67b,000000
+   HelmetDesignStr: 37,ffe887,f9d67b,000000
+   SuitDesignStr: 22,000000,e6ba64,eece5e
+   BodyType: 1
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Finland
+   FlairID: 70
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 16
+   UserName: Zygimantas Simkus4
+   AbbrevName: Simkus4, ?
+   Initials: ÅÅ
+   UserID: 1306383
+   TeamID: 0
+   TeamName: Zygimantas Simkus4
+   CarNumber: "17"
+   CarNumberRaw: 17
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3297
+   LicLevel: 15
+   LicSubLevel: 351
+   LicString: B 3.51
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 7,ffd473,ffd473,000000.000000
+   HelmetDesignStr: 35,ffd473,ffd473,ffd473
+   SuitDesignStr: 28,ffd473,000000,000000
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 408
+   CarSponsor_2: 204
+   ClubName: None
+   ClubID: 0
+   FlairName: Lithuania
+   FlairID: 119
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 17
+   UserName: Pablo Fernandez Alonso
+   AbbrevName: Alonso, P
+   Initials: PA
+   UserID: 387171
+   TeamID: 0
+   TeamName: Pablo Fernandez Alonso
+   CarNumber: "18"
+   CarNumberRaw: 18
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3119
+   LicLevel: 15
+   LicSubLevel: 320
+   LicString: B 3.20
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 3,fc06cb,111111,070303
+   HelmetDesignStr: 54,fed2ff,fed2ff,070303
+   SuitDesignStr: 19,000000,000000,fed2ff
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Spain
+   FlairID: 198
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 18
+   UserName: Benjamin BK Kern
+   AbbrevName: Kern, B
+   Initials: BK
+   UserID: 609055
+   TeamID: 0
+   TeamName: Benjamin BK Kern
+   CarNumber: "19"
+   CarNumberRaw: 19
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3093
+   LicLevel: 18
+   LicSubLevel: 231
+   LicString: A 2.31
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,000000,e46303,000000.a734f7
+   HelmetDesignStr: 31,000000,e46303,000000
+   SuitDesignStr: 22,000000,e46303,000000
+   BodyType: 1
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Germany
+   FlairID: 77
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 19
+   UserName: Kaleb Aguilar
+   AbbrevName: Aguilar, K
+   Initials: KA
+   UserID: 1068259
+   TeamID: 0
+   TeamName: Kaleb Aguilar
+   CarNumber: "20"
+   CarNumberRaw: 20
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3055
+   LicLevel: 18
+   LicSubLevel: 253
+   LicString: A 2.53
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,ecf108,ff0000,ffffff
+   HelmetDesignStr: 18,ecf108,ff0000,ffffff
+   SuitDesignStr: 7,000000,111111,ffffff
+   BodyType: 0
+   FaceType: 8
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Puerto Rico
+   FlairID: 169
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 20
+   UserName: Neil Desai
+   AbbrevName: Desai, N
+   Initials: ND
+   UserID: 930268
+   TeamID: 0
+   TeamName: Neil Desai
+   CarNumber: "21"
+   CarNumberRaw: 21
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 3051
+   LicLevel: 18
+   LicSubLevel: 288
+   LicString: A 2.88
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 3,000000,ff0000,ffffff
+   HelmetDesignStr: 12,000000,ff0000,ffffff
+   SuitDesignStr: 21,000000,ff0000,ffffff
+   BodyType: 0
+   FaceType: 4
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: United States
+   FlairID: 223
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 21
+   UserName: Ilya Lanevski
+   AbbrevName: Lanevski, I
+   Initials: IL
+   UserID: 972599
+   TeamID: 0
+   TeamName: Ilya Lanevski
+   CarNumber: "22"
+   CarNumberRaw: 22
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 2961
+   LicLevel: 15
+   LicSubLevel: 391
+   LicString: B 3.91
+   LicColor: 0x00c702
+   IsSpectator: 0
+   CarDesignStr: 0,3db3f6,3db3f6,3db3f6;e6e6e6
+   HelmetDesignStr: 5,f08af9,f08af9,f08af9
+   SuitDesignStr: 24,000000,000000,f08af9
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Slovakia
+   FlairID: 191
+   DivisionName: Division 3
+   DivisionID: 2
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 22
+   UserName: Lluis Mas
+   AbbrevName: Mas, L
+   Initials: LM
+   UserID: 1341997
+   TeamID: 0
+   TeamName: Lluis Mas
+   CarNumber: "23"
+   CarNumberRaw: 23
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 2954
+   LicLevel: 18
+   LicSubLevel: 232
+   LicString: A 2.32
+   LicColor: 0x0153db
+   IsSpectator: 0
+   CarDesignStr: 5,000000,ffffff,3cd261,000000
+   HelmetDesignStr: 28,00d1ff,000000,ffffff
+   SuitDesignStr: 6,000000,000000,000000
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Spain
+   FlairID: 198
+   DivisionName: Division 2
+   DivisionID: 1
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 23
+   UserName: Paul Johann Greimel
+   AbbrevName: Greimel, P
+   Initials: PG
+   UserID: 528792
+   TeamID: 0
+   TeamName: Paul Johann Greimel
+   CarNumber: "24"
+   CarNumberRaw: 24
+   CarPath: porsche9922cup
+   CarClassID: 4093
+   CarID: 208
+   CarIsPaceCar: 0
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: Porsche 911 Cup (992.2)
+   CarScreenNameShort: Porsche 911 Cup (992.2)
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: Porsche 992.2
+   CarClassRelSpeed: 51
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 104.5809
+   IRating: 2700
+   LicLevel: 10
+   LicSubLevel: 235
+   LicString: C 2.35
+   LicColor: 0xfeec04
+   IsSpectator: 0
+   CarDesignStr: 1,ff0000,00ff00,0000ff;000000
+   HelmetDesignStr: 36,989898,d03c3c,ffffff
+   SuitDesignStr: 10,e34e4e,e84f4f,000000
+   BodyType: 0
+   FaceType: 4
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,777777,000000
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: Austria
+   FlairID: 17
+   DivisionName: Division 3
+   DivisionID: 2
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+ - CarIdx: 64
+   UserName: Pace Car
+   AbbrevName: 
+   Initials: 
+   UserID: -1
+   TeamID: 0
+   TeamName: Pace Car
+   CarNumber: "0"
+   CarNumberRaw: 0
+   CarPath: safety pcporsche911cup
+   CarClassID: 11
+   CarID: 108
+   CarIsPaceCar: 1
+   CarIsAI: 0
+   CarIsElectric: 0
+   CarScreenName: safety pcporsche911cup
+   CarScreenNameShort: safety pcporsche911cup
+   CarCfg: -1
+   CarCfgName: 
+   CarCfgCustomPaintExt: 
+   CarClassShortName: 
+   CarClassRelSpeed: 0
+   CarClassLicenseLevel: 0
+   CarClassMaxFuelPct: 1.000 %
+   CarClassWeightPenalty: 0.000 kg
+   CarClassPowerAdjust: 0.000 %
+   CarClassDryTireSetLimit: 0 %
+   CarClassColor: 0xffffff
+   CarClassEstLapTime: 108.6568
+   IRating: 0
+   LicLevel: 1
+   LicSubLevel: 0
+   LicString: R 0.00
+   LicColor: 0xffffff
+   IsSpectator: 0
+   CarDesignStr: 0,ffffff,ffffff,ffffff
+   HelmetDesignStr: 0,ffffff,ffffff,ffffff
+   SuitDesignStr: 0,ffffff,ffffff,ffffff
+   BodyType: 0
+   FaceType: 0
+   HelmetType: 0
+   CarNumberDesignStr: 0,0,ffffff,ffffff,ffffff
+   CarSponsor_1: 0
+   CarSponsor_2: 0
+   ClubName: None
+   ClubID: 0
+   FlairName: -none-
+   FlairID: 0
+   DivisionName: Division 1
+   DivisionID: 0
+   CurDriverIncidentCount: -1
+   TeamIncidentCount: -1
+
+SplitTimeInfo:
+ Sectors:
+ - SectorNum: 0
+   SectorStartPct: 0.000000
+ - SectorNum: 1
+   SectorStartPct: 0.184456
+ - SectorNum: 2
+   SectorStartPct: 0.337214
+ - SectorNum: 3
+   SectorStartPct: 0.504637
+ - SectorNum: 4
+   SectorStartPct: 0.734279
+ - SectorNum: 5
+   SectorStartPct: 0.829332
+
+CarSetup:
+ UpdateCount: 14
+ Tires:
+  TireType:
+   TireType: Dry
+  LeftFront:
+   StartingPressure: 159 kPa
+   LastHotPressure: 173 kPa
+   LastTempsOMI: 69C, 81C, 87C
+   TreadRemaining: 99%, 98%, 98%
+  LeftRear:
+   StartingPressure: 159 kPa
+   LastHotPressure: 178 kPa
+   LastTempsOMI: 82C, 88C, 94C
+   TreadRemaining: 97%, 97%, 96%
+  RightFront:
+   StartingPressure: 159 kPa
+   LastHotPressure: 170 kPa
+   LastTempsIMO: 80C, 74C, 65C
+   TreadRemaining: 98%, 98%, 99%
+  RightRear:
+   StartingPressure: 159 kPa
+   LastHotPressure: 175 kPa
+   LastTempsIMO: 88C, 82C, 74C
+   TreadRemaining: 97%, 97%, 98%
+ Chassis:
+  Front:
+   FrontBrakePadMu: 0.58(Delivery)
+   HeadlightXTape: Fitted
+   ArbSetting: 1
+   ToeIn: -3.0 mm
+   FuelLevel: 44.0 L
+   FuelLowWarning: 5.0 L
+   FrontWeight: 38.6%
+  LeftFront:
+   CornerWeight: 2679 N
+   RideHeight: 72.0 mm
+   SpringPerchOffset: 6.25 mm
+   Camber: -4.5 deg
+  LeftRear:
+   CornerWeight: 4253 N
+   RideHeight: 106.2 mm
+   SpringPerchOffset: 5.75 mm
+   Camber: -4.0 deg
+   ToeIn: +0.0 mm
+  InCarDials:
+   DisplayPage: Race 1
+   TcMode: Dry
+   AbsSetting: 2 (ABS)
+   TcSetting: 1 (TC)
+   ThrottleSetting: 2 (ATH)
+   BrakePressureBias: 50.0%
+   CrossWeight: 50.0%
+  RightFront:
+   CornerWeight: 2679 N
+   RideHeight: 72.0 mm
+   SpringPerchOffset: 6.25 mm
+   Camber: -4.5 deg
+  RightRear:
+   CornerWeight: 4253 N
+   RideHeight: 106.2 mm
+   SpringPerchOffset: 5.75 mm
+   Camber: -4.0 deg
+   ToeIn: +0.0 mm
+  Rear:
+   RearBrakePadMu: 0.42(Delivery)
+   ArbSetting: 5
+   WingAngle: 7
+
+...
